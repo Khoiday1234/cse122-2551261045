@@ -1,0 +1,44 @@
+:root {
+    --nen: #FFFDE7;
+    --vien: #9E9E9E;
+    --dodam: #D40000;
+    --hongphan: #FFD9E6;
+    --xanhduong: #0033CC;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.khung-tho {
+    width: 640px;
+    padding: 24px;
+    background-color: var(--nen);
+    border: 1px solid var(--vien);
+    text-align: center;
+    box-sizing: border-box;
+}
+.kho-xanh {
+    color: var(--xanhduong);
+    font-style: italic;
+    line-height: 1.7;
+}
+.kho-do {
+    color: var(--dodam);
+    font-style: italic;
+    line-height: 1.7;
+}
+h1 {
+    color: var(--dodam);
+    background-color: var(--hongphan);
+    font-size: 26px;
+    padding: 6px 0;
+    margin: 0 0 20px;
+}
+hr {
+    width: 55%;
+    border: none;
+    border-top: 1px solid var(--xanhduong);
+}
