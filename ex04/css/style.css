@@ -1,0 +1,89 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #222;
+}
+
+.bai-viet {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 20px 0;
+    color: #0b4da2;
+    text-align: center;
+    font-size: 34px;
+    line-height: 1.3;
+}
+
+h1 span {
+    display: block;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-top: 6px;
+}
+
+.anh-banner {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 17px;
+    margin: 0 0 16px 0;
+}
+
+p:not(.tieu-de-phu)::first-letter {
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: #9b1b1b;
+    float: left;
+    line-height: 0.9;
+    padding: 0.1rem 0.45rem 0 0;
+}
+
+.tieu-de-phu {
+    background-color: #1456c8;
+    color: #ffffff;
+    text-align: right;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin: 14px 0 18px 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h1 span {
+        font-size: 15px;
+    }
+
+    .anh-banner {
+        height: 200px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .tieu-de-phu {
+        text-align: center;
+    }
+}
