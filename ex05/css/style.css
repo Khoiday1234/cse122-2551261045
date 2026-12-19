@@ -1,0 +1,51 @@
+body {
+  font-family: "Times New Roman", serif;
+  margin: 24px auto;
+  max-width: 800px;
+}
+
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.bocuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-trai img {
+  width: 100%;
+  height: auto;
+}
+
+.nhanmuc {
+  display: inline-block;
+  background-color: #FFC0CB;
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 4px 10px;
+  margin: 0 0 8px;
+}
+
+ul {
+  margin: 0 0 16px;
+  line-height: 1.9;
+}
+
+.dsvuong { list-style-type: square; }
+.dstron  { list-style-type: circle; }
+
+.banquyen {
+  text-align: center;
+  margin: 0;
+}
+
+.banquyen a {
+  color: #0000EE;
+  text-decoration: underline;
+}
