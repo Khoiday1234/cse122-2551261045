@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at top, #1f2937, #0b1120);
+}
+
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  padding: 18px;
+  background-color: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid #1f2937;
+}
+
+.man-hinh {
+  background-color: #022c22;
+  color: #4ade80;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #064e3b;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  font-size: 14px;
+  min-height: 20px;
+  color: #86efac;
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.phep-tinh::-webkit-scrollbar {
+  display: none;
+}
+
+.ket-qua {
+  margin-top: 6px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #4ade80;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ket-qua::-webkit-scrollbar {
+  display: none;
+}
+
+.ket-qua.loi {
+  font-size: 20px;
+  color: #fca5a5;
+}
+
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.phim {
+  height: 54px;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.08s ease;
+  user-select: none;
+}
+
+.phim:hover {
+  filter: brightness(1.14);
+}
+
+.phim:active {
+  transform: scale(0.96);
+}
+
+.phim:focus-visible {
+  outline: 2px solid #4ade80;
+  outline-offset: 2px;
+}
+
+.so {
+  background-color: #25313f;
+}
+
+.op {
+  background-color: #0d6efd;
+}
+
+.bang {
+  background-color: #16a34a;
+}
+
+.xoa {
+  background-color: #dc2626;
+}
+
+.rong {
+  grid-column: span 2;
+}
