@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  padding: 22px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+  text-align: center;
+}
+
+.to-lich {
+  background-color: #FFFFFF;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 20px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+  color: #C62828;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.to-lich .thang {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.to-lich .ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+
+.to-lich .thu {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.chao {
+  margin: 16px 0;
+  color: #C62828;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+#form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 14px 12px;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.o-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.o-nhap input {
+  width: 100%;
+  padding: 7px 6px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  outline: none;
+  color: #0f172a;
+}
+
+.o-nhap input:focus {
+  border-color: #1565C0;
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.16);
+}
+
+.nut-in {
+  padding: 8px 14px;
+  background-color: #52677d;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  height: 33px;
+  transition: background-color 0.2s ease;
+}
+
+.nut-in:hover {
+  background-color: #1565C0;
+}
+
+.thong-bao-loi {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #C62828;
+  font-weight: 600;
+}
+
+@media (max-width: 440px) {
+  .khung-bai {
+    padding: 16px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+  }
+
+  .nut-in {
+    width: 100%;
+  }
+}
