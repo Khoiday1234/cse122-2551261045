@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 20px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f4f7;
+  color: #333333;
+}
+
+.trang-tin {
+  width: 1040px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dautrang {
+  padding: 18px 24px;
+  border-bottom: 3px solid #1668C1;
+}
+
+.dautrang h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1668C1;
+}
+
+.khung-chinh {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+}
+
+nav {
+  background-color: #f7fafd;
+  border-right: 1px solid #dce6f2;
+  padding: 16px 18px;
+}
+
+.tieu-de-menu {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #5a6b82;
+  letter-spacing: 0.4px;
+}
+
+nav a {
+  display: block;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #1668C1;
+  text-decoration: none;
+  border-bottom: 1px solid #e8eff7;
+}
+
+nav a:last-child {
+  border-bottom: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #0d4a8e;
+}
+
+main {
+  padding: 18px 22px 24px;
+}
+
+.chuyen-muc {
+  margin-bottom: 22px;
+}
+
+.chuyen-muc:last-child {
+  margin-bottom: 0;
+}
+
+.thanh-cm {
+  margin: 0 0 12px;
+  padding: 7px 12px;
+  background-color: #1668C1;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+.bai-nho {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: start;
+  padding: 10px 0 14px;
+  border-bottom: 1px solid #e6ecf2;
+}
+
+.bai-nho:last-of-type {
+  border-bottom: none;
+}
+
+.noi-dung-bai h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1668C1;
+}
+
+.noi-dung-bai p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #333333;
+}
+
+.bai-nho img {
+  width: 140px;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.ve-dau-trang {
+  margin: 6px 0 0;
+  text-align: right;
+  font-size: 12px;
+}
+
+.ve-dau-trang a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.ve-dau-trang a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  body {
+    margin: 0;
+  }
+
+  .khung-chinh {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    border-right: none;
+    border-bottom: 1px solid #dce6f2;
+  }
+}
