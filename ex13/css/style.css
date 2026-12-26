@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f6;
+}
+
+.khung-dong-ho {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.dong-ho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background-color: #000000;
+  border-radius: 8px;
+  padding: 10px 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+
+.dong-ho img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+.dong-ho img.dau-hai-cham.tat {
+  opacity: 0.18;
+}
+
+.chao {
+  background-color: #FFFFFF;
+  color: #C62828;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 22px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  text-align: center;
+}
