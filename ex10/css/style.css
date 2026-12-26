@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 40px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+}
+
+.the-form header {
+  background-color: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 14px;
+  color: #ccfbf1;
+}
+
+form {
+  padding: 24px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.nhom-truong input,
+.nhom-truong select,
+.nhom-truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #0f172a;
+  background-color: #FFFFFF;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-truong input::placeholder,
+.nhom-truong textarea::placeholder {
+  color: #64748b;
+}
+
+.nhom-truong input:focus,
+.nhom-truong select:focus,
+.nhom-truong textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+}
+
+.nhom-truong textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.nhom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nhom-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.nhom-checkbox label {
+  font-size: 14px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.hang-nut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nut {
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut:active {
+  transform: translateY(1px);
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-gui:hover {
+  background-color: #0d5e58;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.nut-nhap-lai:hover {
+  background-color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 16px 12px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  form {
+    padding: 20px;
+  }
+}
